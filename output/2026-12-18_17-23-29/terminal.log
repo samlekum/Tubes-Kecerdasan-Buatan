@@ -1,0 +1,71 @@
+======================================================================
+PENGATURAN RUN
+======================================================================
+Waktu run    : 2026-12-18 17:23:29
+Folder output: C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\2026-12-18_17-23-29
+FEATURE_SET  : raw
+AUGMENT      : True
+TEST_SIZE    : 0.2
+RANDOM_STATE : 42
+CV_FOLDS     : 5
+PARAM_GRID   : {'knn__n_neighbors': [1, 3, 5, 7, 9, 11, 15], 'knn__weights': ['uniform', 'distance'], 'knn__metric': ['euclidean', 'manhattan']}
+====================================================================== 
+
+Shape data: (7861, 10)
+
+Distribusi kelas:
+No Fault          2365
+LLG (A-B-G)       1134
+LLLG (A-B-C-G)    1133
+LG (A-G)          1129
+LLL (A-B-C)       1096
+LL (B-C)          1004
+Name: count, dtype: int64
+
+Train: 11514 | Test: 2881  (AUGMENT=True)
+
+Distribusi kelas train:
+No Fault          1892
+LLG (A-B-G)        907
+LLG (B-C-G)        907
+LLG (A-C-G)        907
+LLLG (A-B-C-G)     906
+LG (A-G)           903
+LG (B-G)           903
+LG (C-G)           903
+LLL (A-B-C)        877
+LL (B-C)           803
+LL (A-C)           803
+LL (A-B)           803
+Name: count, dtype: int64
+Fitting 5 folds for each of 28 candidates, totalling 140 fits
+
+Parameter terbaik : {'knn__metric': 'euclidean', 'knn__n_neighbors': 1, 'knn__weights': 'uniform'}
+F1 macro CV terbaik: 0.9116
+
+Akurasi   : 0.9292
+F1 (macro): 0.9230
+
+                precision    recall  f1-score   support
+
+      LG (A-G)     0.9784    1.0000    0.9891       226
+      LG (B-G)     0.9784    1.0000    0.9891       226
+      LG (C-G)     0.9784    1.0000    0.9891       226
+      LL (A-B)     0.9517    0.9801    0.9657       201
+      LL (A-C)     1.0000    1.0000    1.0000       201
+      LL (B-C)     1.0000    1.0000    1.0000       201
+   LLG (A-B-G)     1.0000    0.9780    0.9889       227
+   LLG (A-C-G)     1.0000    0.9780    0.9889       227
+   LLG (B-C-G)     1.0000    0.9780    0.9889       227
+   LLL (A-B-C)     0.5721    0.5434    0.5574       219
+LLLG (A-B-C-G)     0.6121    0.6256    0.6187       227
+      No Fault     1.0000    1.0000    1.0000       473
+
+      accuracy                         0.9292      2881
+     macro avg     0.9226    0.9236    0.9230      2881
+  weighted avg     0.9284    0.9292    0.9287      2881
+
+Confusion matrix disimpan di C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\2026-12-18_17-23-29\confusion_matrix_knn.png
+Tabel CSV disimpan di C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\2026-12-18_17-23-29 (classification_report_knn, confusion_matrix_knn, predictions_knn)
+Model disimpan di C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\2026-12-18_17-23-29\knn_model.joblib
+Ringkasan disimpan di C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\2026-12-18_17-23-29\summary.csv dan ditambahkan ke C:\Important\WORKSPACE\Telkom University\Semester 5\Mata Kuliah Semester 5\Kecerdasan Buatan\Tugas Besar\output\ringkasan_semua_run.csv

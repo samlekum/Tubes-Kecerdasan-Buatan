@@ -1,0 +1,2 @@
+﻿waktu_run,folder,feature_set,augment,test_size,random_state,cv_folds,n_train,n_test,best_n_neighbors,best_weights,best_metric,f1_macro_cv,akurasi_test,f1_macro_test
+2026-12-18 17:23:29,2026-12-18_17-23-29,raw,True,0.2,42,5,11514,2881,1,uniform,euclidean,0.9116,0.9292,0.923
