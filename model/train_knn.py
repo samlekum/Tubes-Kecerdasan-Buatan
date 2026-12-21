@@ -1,5 +1,5 @@
 """Bangun pipeline (scaling + KNN) dan cari hyperparameter terbaik pakai GridSearchCV."""
-from sklearn.model_selection import GridSearchCV, StratifiedKFold
+from sklearn.model_selection import GridSearchCV
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -17,9 +17,7 @@ def build_pipeline():
     ])
 
 
-def train(X_train, y_train):
-    cv = StratifiedKFold(n_splits=config.CV_FOLDS, shuffle=True,
-                         random_state=config.RANDOM_STATE)
+def train(X_train, y_train, cv):
     grid = GridSearchCV(
         build_pipeline(),
         param_grid=config.PARAM_GRID,

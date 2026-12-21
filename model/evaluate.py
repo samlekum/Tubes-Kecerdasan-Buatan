@@ -16,11 +16,14 @@ CSV_ENC = "utf-8-sig"      # supaya Excel di Windows membaca file CSV dengan ben
 def evaluate(model, X_test, y_test, filename="confusion_matrix_knn.png"):
     y_pred = model.predict(X_test)
     acc = accuracy_score(y_test, y_pred)
-    f1 = f1_score(y_test, y_pred, average="macro")
+    # Hanya kelas yang ada di data uji yang dirata-rata
+    true_labels = sorted(set(y_test))
+    f1 = f1_score(y_test, y_pred, labels=true_labels, average="macro", zero_division=0)
 
     print(f"\nAkurasi   : {acc:.4f}")
     print(f"F1 (macro): {f1:.4f}\n")
-    print(classification_report(y_test, y_pred, digits=4))
+    print(classification_report(y_test, y_pred, labels=true_labels, digits=4,
+                                zero_division=0))
 
     os.makedirs(config.OUTPUT_DIR, exist_ok=True)
     tag = os.path.splitext(filename)[0].replace("confusion_matrix_", "")   # mis. "knn"
@@ -38,7 +41,7 @@ def evaluate(model, X_test, y_test, filename="confusion_matrix_knn.png"):
 
     # --- tabel CSV ---
     report = pd.DataFrame(classification_report(
-        y_test, y_pred, output_dict=True, zero_division=0)).T
+        y_test, y_pred, labels=true_labels, output_dict=True, zero_division=0)).T
     report.index.name = "kelas"
     report.to_csv(os.path.join(config.OUTPUT_DIR, f"classification_report_{tag}.csv"),
                   encoding=CSV_ENC)

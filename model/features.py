@@ -19,10 +19,15 @@ SQRT3 = np.sqrt(3.0)
 
 def build_features(df, feature_set=None):
     feature_set = feature_set or config.FEATURE_SET
-    if feature_set not in ("raw", "residual", "extended"):
+    if feature_set not in ("raw", "logi0", "residual", "extended"):
         raise ValueError(f"FEATURE_SET tidak dikenal: {feature_set}")
 
     out = df[config.FEATURE_COLS].copy()
+
+    if feature_set == "logi0":
+        # Skala log: selisih I0 yang kecil (LLL ~2 vs LLLG ~0.002) tidak tenggelam
+        # oleh I0 gangguan lain yang nilainya ratusan. 1e-9 mencegah log(0).
+        out["logI0"] = np.log10((df["Ia"] + df["Ib"] + df["Ic"]).abs() + 1e-9)
 
     if feature_set in ("residual", "extended"):
         out["I0"] = df["Ia"] + df["Ib"] + df["Ic"]

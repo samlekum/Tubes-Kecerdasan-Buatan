@@ -13,9 +13,10 @@ FEATURE_COLS = ["Ia", "Ib", "Ic", "Va", "Vb", "Vc"]   # kolom mentah dari CSV
 
 # Pilihan fitur untuk model (lihat features.py):
 #   "raw"      : 6 fitur mentah
+#   "logi0"    : raw + log10|Ia+Ib+Ic| (pembeda LLL vs LLLG)
 #   "residual" : raw + I0 (Ia+Ib+Ic) + V0 (Va+Vb+Vc)
 #   "extended" : residual + transformasi Clarke (alpha, beta) + |Ia|,|Ib|,|Ic|
-FEATURE_SET = "raw"
+FEATURE_SET = "logi0"
 
 # Semua kemungkinan gangguan, kode = [G C B A]
 FAULT_NAMES = {

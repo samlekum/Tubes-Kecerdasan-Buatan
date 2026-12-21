@@ -1,0 +1,7 @@
+﻿,prediksi: LG (A-G),prediksi: LL (B-C),prediksi: LLG (A-B-G),prediksi: LLL (A-B-C),prediksi: LLLG (A-B-C-G),prediksi: No Fault
+asli: LG (A-G),226,0,0,0,0,0
+asli: LL (B-C),0,201,0,0,0,0
+asli: LLG (A-B-G),5,0,221,1,0,0
+asli: LLL (A-B-C),0,0,0,218,1,0
+asli: LLLG (A-B-C-G),0,0,0,1,226,0
+asli: No Fault,1,0,0,0,0,472

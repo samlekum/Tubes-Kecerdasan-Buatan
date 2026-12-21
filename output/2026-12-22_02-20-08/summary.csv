@@ -1,0 +1,2 @@
+﻿waktu_run,folder,feature_set,augment,test_size,random_state,cv_folds,n_train,n_test_asli,n_test_rotasi,best_n_neighbors,best_weights,best_metric,f1_macro_cv,akurasi_test,f1_macro_test,akurasi_rotasi,f1_macro_rotasi,akurasi_blok,f1_macro_blok
+2026-12-22 02:20:08,2026-12-22_02-20-08,logi0,True,0.2,42,5,11514,1573,2881,1,uniform,euclidean,0.9878,0.9943,0.9935,0.9934,0.9931,0.8286,0.8158
