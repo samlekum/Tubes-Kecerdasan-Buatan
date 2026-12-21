@@ -1,0 +1,7 @@
+﻿asli \ prediksi,LG (A-G),LL (B-C),LLG (A-B-G),LLL (A-B-C),LLLG (A-B-C-G),No Fault
+LG (A-G),226,0,0,0,0,0
+LL (B-C),0,201,0,0,0,0
+LLG (A-B-G),5,0,221,1,0,0
+LLL (A-B-C),0,0,0,218,1,0
+LLLG (A-B-C-G),0,0,0,1,226,0
+No Fault,1,0,0,0,0,472

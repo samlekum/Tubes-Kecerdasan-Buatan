@@ -1,0 +1,26 @@
+                       pemeriksaan  hasil
+0                     jumlah baris   7861
+1              jumlah fitur mentah      6
+2                     nilai kosong      0
+3                   baris duplikat      0
+4                   fitur duplikat      0
+5  fitur identik di train dan test      0
+6              label tidak dikenal      0 
+
+     count     mean       std       min       25%     50%       75%       max  outlier_IQR
+Ia  7861.0  13.7212  464.7417 -883.5423 -119.8025  2.0428  227.2464  885.7386         1802
+Ib  7861.0 -44.8453  439.2692 -900.5270 -271.8459  5.5133   91.1943  889.8689         1216
+Ic  7861.0  34.3924  371.1074 -883.3578  -61.0342 -4.3267   49.1151  901.2743         2524
+Va  7861.0  -0.0077    0.2892   -0.6207   -0.1303 -0.0053    0.1116    0.5953         1160
+Vb  7861.0   0.0012    0.3134   -0.6080   -0.1595  0.0016    0.1535    0.6279           71
+Vc  7861.0   0.0065    0.3079   -0.6127   -0.2160  0.0093    0.2400    0.6002            0 
+
+                asli  train  test
+kelas                            
+No Fault        2365   1892   473
+LLG (A-B-G)     1134    907   227
+LLLG (A-B-C-G)  1133    906   227
+LG (A-G)        1129    903   226
+LLL (A-B-C)     1096    877   219
+LL (B-C)        1004    803   201 
+

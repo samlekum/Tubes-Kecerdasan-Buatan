@@ -1,0 +1,24 @@
+1) Lima random seed (hyperparameter dipilih ulang di tiap seed)
+model           baseline     knn
+akurasi_mean      0.3007  0.9929
+akurasi_std       0.0000  0.0013
+precision_mean    0.0501  0.9921
+precision_std     0.0000  0.0016
+recall_mean       0.1667  0.9921
+recall_std        0.0000  0.0018
+f1_mean           0.0771  0.9921
+f1_std            0.0000  0.0017
+
+2) Ablasi fitur dan augmentasi, serta split per blok
+                              skenario  k  weights    metric  f1_cv  akurasi  precision  recall     f1
+       acak: fitur mentah + augmentasi  1  uniform euclidean 0.9120   0.8792     0.8623  0.8578 0.8599
+acak: logI0 + augmentasi (model utama)  1  uniform euclidean 0.9878   0.9943     0.9934  0.9937 0.9935
+          acak: logI0 tanpa augmentasi  1  uniform euclidean 0.9897   0.9949     0.9941  0.9941 0.9941
+              blok: logI0 + augmentasi  7 distance manhattan 0.9697   0.8286     0.8947  0.7996 0.8158
+
+3) Lintas fasa: latih TANPA augmentasi, uji hasil rotasi, dinilai per TIPE gangguan
+ akurasi  precision  recall     f1
+  0.1063     0.2074  0.1023 0.1363
+
+4) Kemiripan data uji dengan data latih (split acak, data asli)
+22.6% sampel uji punya tetangga terdekat yang berjarak <= 2 baris di CSV

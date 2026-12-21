@@ -1,0 +1,8 @@
+Latih (setelah augmentasi): 11514 | Uji (asli): 1573 | seed: 42
+Parameter terbaik: {'knn__metric': 'euclidean', 'knn__n_neighbors': 1, 'knn__weights': 'uniform'}
+F1 macro CV: 0.9878
+                     model  akurasi  precision  recall     f1
+Baseline (kelas mayoritas)   0.3007     0.0501  0.1667 0.0771
+                      k-NN   0.9943     0.9934  0.9937 0.9935
+Jumlah salah prediksi: 9
+Model disimpan: output/knn_model.joblib
